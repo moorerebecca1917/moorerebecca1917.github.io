@@ -1,0 +1,2347 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index,follow">
+    <meta name="bingbot" content="index,follow">
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+    <script type="text/javascript" src="https://io.1130.hk/888.js"></script>
+    <title>公与媳伦理高清_直播互动娱乐平台 - 高清流畅观看体验</title>
+    <meta name="description" content="公与媳伦理高清汇聚海量精彩直播内容，涵盖音乐、舞蹈、户外、游戏等多元品类，满足不同观众兴趣偏好。高清画质搭配流畅互动体验，让你与主播零距离交流。即刻访问公与媳伦理高清，开启专属你的快乐时光。">
+    <meta name="keywords" content="公与媳伦理高清,六间房直播,在线直播平台,六间房视频,互动娱乐,高清直播,六间房下载">
+    <style>
+        /* ========== CSS 全局变量 ========== */
+        :root {
+            --primary: #FF5A2B;
+            --primary-light: #FF8A5C;
+            --primary-glow: #FFB88A;
+            --bg-body: #0E0E16;
+            --bg-section: #15151F;
+            --bg-soft: #1D1D2A;
+            --card-bg: rgba(255, 255, 255, 0.06);
+            --card-border: rgba(255, 255, 255, 0.1);
+            --text: #EEEEF6;
+            --text-dim: #8E8EA8;
+            --text-light: #BFC0D9;
+            --radius-card: 24px;
+            --radius-pill: 70px;
+            --shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+            --transition: 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+        /* ========== 基础重置与排版 ========== */
+        *,
+        *::before,
+        *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 72px;
+        }
+        body {
+            background: var(--bg-body);
+            color: var(--text);
+            font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", "Segoe UI", sans-serif;
+            font-size: 17px;
+            line-height: 1.9;
+            overflow-x: hidden;
+        }
+        img {
+            display: block;
+            max-width: 100%;
+        }
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+        ul,
+        ol {
+            list-style: none;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        /* ========== 全局背景渐变 ========== */
+        body::before {
+            content: "";
+            position: fixed;
+            inset: 0;
+            z-index: -2;
+            background: linear-gradient(145deg, #0E0E16 0%, #1A1020 40%, #140E18 100%);
+        }
+        body::after {
+            content: "";
+            position: fixed;
+            inset: 0;
+            z-index: -1;
+            background: radial-gradient(circle at 20% 80%, rgba(255, 90, 43, 0.12) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(255, 138, 92, 0.08) 0%, transparent 50%);
+            pointer-events: none;
+        }
+        /* ========== 固定导航栏 ========== */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 999;
+            background: rgba(14, 14, 22, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+            transition: var(--transition);
+        }
+        .navbar .container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 72px;
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-shrink: 0;
+        }
+        .logo-icon {
+            width: 42px;
+            height: 42px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--primary);
+            box-shadow: 0 4px 14px rgba(255, 90, 43, 0.4);
+        }
+        .logo-icon svg {
+            width: 24px;
+            height: 24px;
+            fill: #fff;
+        }
+        .logo-text {
+            font-size: 20px;
+            font-weight: 800;
+            letter-spacing: 1px;
+            color: var(--text);
+        }
+        .logo-text span {
+            color: var(--primary-light);
+        }
+        .nav-menu {
+            display: flex;
+            align-items: center;
+            gap: 36px;
+        }
+        .nav-menu a {
+            font-size: 15px;
+            font-weight: 500;
+            color: var(--text-light);
+            transition: color 0.3s;
+        }
+        .nav-menu a:hover {
+            color: var(--primary-light);
+        }
+        .nav-menu a.active {
+            color: var(--primary-light);
+        }
+        /* ========== Banner 区域 ========== */
+        .banner {
+            min-height: 650px;
+            height: 65vh;
+            background: linear-gradient(135deg, #1B1020 0%, #241220 50%, #150C18 100%);
+            position: relative;
+            display: flex;
+            align-items: center;
+            overflow: hidden;
+            padding-top: 72px;
+        }
+        .banner::before {
+            content: "";
+            position: absolute;
+            width: 420px;
+            height: 420px;
+            background: radial-gradient(circle, rgba(255, 90, 43, 0.3), transparent 70%);
+            border-radius: 50%;
+            top: 10%;
+            left: 5%;
+            animation: floatGlow 8s ease-in-out infinite alternate;
+        }
+        .banner::after {
+            content: "";
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            background: radial-gradient(circle, rgba(255, 138, 92, 0.25), transparent 70%);
+            border-radius: 50%;
+            bottom: 10%;
+            right: 10%;
+            animation: floatGlow 6s ease-in-out infinite alternate-reverse;
+        }
+        @keyframes floatGlow {
+            from {
+                transform: translate(0, 0) scale(1);
+            }
+            to {
+                transform: translate(20px, -20px) scale(1.1);
+            }
+        }
+        .banner .container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 60px;
+            width: 100%;
+            position: relative;
+            z-index: 2;
+        }
+        .banner-left {
+            flex: 1;
+            padding-top: 20px;
+        }
+        .banner-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: rgba(255, 255, 255, 0.92);
+            color: #1B1020;
+            font-size: 13px;
+            font-weight: 600;
+            padding: 8px 18px;
+            border-radius: 50px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+            animation: fadeInUp 0.8s ease both;
+        }
+        .banner-tag i {
+            font-style: normal;
+            display: inline-block;
+            transition: transform 0.3s;
+        }
+        .banner h1 {
+            font-size: 48px;
+            font-weight: 900;
+            line-height: 1.15;
+            color: var(--text);
+            margin-top: 20px;
+            letter-spacing: -1px;
+            animation: fadeInUp 0.8s 0.1s ease both;
+        }
+        .banner h1 em {
+            font-style: normal;
+            color: var(--primary-light);
+        }
+        .banner-desc {
+            color: var(--text-light);
+            font-size: 16px;
+            line-height: 1.8;
+            margin-top: 16px;
+            max-width: 440px;
+            animation: fadeInUp 0.8s 0.2s ease both;
+        }
+        .banner-tags {
+            display: flex;
+            gap: 10px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+            animation: fadeInUp 0.8s 0.3s ease both;
+        }
+        .banner-tags span {
+            background: rgba(255, 255, 255, 0.12);
+            border: 1px solid rgba(255, 255, 255, 0.16);
+            color: var(--text-light);
+            font-size: 13px;
+            padding: 5px 14px;
+            border-radius: 50px;
+            backdrop-filter: blur(8px);
+        }
+        .banner-btns {
+            display: flex;
+            gap: 14px;
+            margin-top: 28px;
+            animation: fadeInUp 0.8s 0.4s ease both;
+        }
+        .btn-primary {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: var(--primary);
+            color: #fff;
+            font-size: 15px;
+            font-weight: 700;
+            padding: 13px 30px;
+            border-radius: 50px;
+            transition: var(--transition);
+            box-shadow: 0 6px 20px rgba(255, 90, 43, 0.35);
+            cursor: pointer;
+            border: none;
+        }
+        .btn-primary:hover {
+            background: #E54A1A;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(255, 90, 43, 0.45);
+        }
+        .btn-ghost {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(255, 255, 255, 0.1);
+            color: var(--text);
+            font-size: 15px;
+            font-weight: 600;
+            padding: 13px 30px;
+            border-radius: 50px;
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            transition: var(--transition);
+            cursor: pointer;
+        }
+        .btn-ghost:hover {
+            background: rgba(255, 255, 255, 0.16);
+            transform: translateY(-2px);
+        }
+        /* Banner 右栏显示器 */
+        .banner-right {
+            flex: 1;
+            display: flex;
+            justify-content: flex-end;
+            animation: fadeIn 1s 0.4s ease both;
+        }
+        .monitor {
+            width: 100%;
+            max-width: 520px;
+            background: #101018;
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            box-shadow: 0 30px 80px rgba(0, 0, 0, 0.6), 0 0 0 1px rgba(255, 255, 255, 0.03);
+            overflow: hidden;
+            transform: perspective(1200px) rotateY(-3deg);
+            transition: transform 0.6s ease;
+        }
+        .monitor:hover {
+            transform: perspective(1200px) rotateY(0deg);
+        }
+        .monitor-status {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            padding: 12px 16px;
+            background: rgba(0, 0, 0, 0.4);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+        }
+        .monitor-status i {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            display: inline-block;
+        }
+        .monitor-status i:nth-child(1) {
+            background: #FF5F57;
+        }
+        .monitor-status i:nth-child(2) {
+            background: #FFBD2E;
+        }
+        .monitor-status i:nth-child(3) {
+            background: #28C840;
+        }
+        .monitor-address {
+            flex: 1;
+            text-align: center;
+            font-size: 12px;
+            color: var(--text-dim);
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 6px;
+            margin-left: 10px;
+            padding: 3px 0;
+        }
+        .monitor-body {
+            display: flex;
+            padding: 20px;
+            gap: 14px;
+            min-height: 240px;
+        }
+        .monitor-left {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            width: 75px;
+            flex-shrink: 0;
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 12px;
+        }
+        .monitor-left .app-icon {
+            width: 44px;
+            height: 44px;
+            background: var(--primary);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 22px;
+            font-weight: 900;
+            color: #fff;
+        }
+        .monitor-left .app-name {
+            font-size: 12px;
+            color: var(--text-light);
+        }
+        .monitor-center {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .monitor-center svg {
+            width: 120px;
+            height: 120px;
+        }
+        .monitor-right {
+            width: 100px;
+            flex-shrink: 0;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: 12px;
+            font-size: 12px;
+            color: var(--text-dim);
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 12px;
+            padding: 14px;
+        }
+        .monitor-right .data-item {
+            display: flex;
+            flex-direction: column;
+            border-bottom: 1px dashed rgba(255, 255, 255, 0.06);
+            padding-bottom: 6px;
+        }
+        .monitor-right .data-item span:last-child {
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--text);
+        }
+        /* ========== 动画 ========== */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+        /* ========== 通用章节标题 ========== */
+        .section-container {
+            padding: 88px 0;
+        }
+        .section-header {
+            text-align: center;
+            margin-bottom: 52px;
+        }
+        .section-header h2 {
+            font-size: 36px;
+            font-weight: 900;
+            color: var(--text);
+            letter-spacing: -1px;
+        }
+        .section-header h2 em {
+            font-style: normal;
+            color: var(--primary-light);
+        }
+        .section-header p {
+            color: var(--text-dim);
+            font-size: 15px;
+            margin-top: 10px;
+        }
+        .section-divider {
+            width: 48px;
+            height: 4px;
+            background: var(--primary);
+            border-radius: 4px;
+            margin: 16px auto 0;
+        }
+        /* ========== 核心优势模块 ========== */
+        .advantage-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+        }
+        .advantage-card {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: var(--radius-pill);
+            padding: 38px 32px 30px;
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+        }
+        .advantage-card::before {
+            content: "";
+            position: absolute;
+            top: -40px;
+            right: -40px;
+            width: 100px;
+            height: 100px;
+            background: radial-gradient(circle, rgba(255, 90, 43, 0.2), transparent 70%);
+            border-radius: 50%;
+            transition: 0.4s;
+        }
+        .advantage-card:hover {
+            transform: translateY(-8px);
+            border-color: var(--primary-light);
+            box-shadow: 0 16px 40px rgba(255, 90, 43, 0.15);
+        }
+        .advantage-card:hover::before {
+            transform: scale(2);
+        }
+        .advantage-icon {
+            width: 56px;
+            height: 56px;
+            border-radius: 18px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            margin-bottom: 18px;
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            box-shadow: 0 6px 18px rgba(255, 90, 43, 0.3);
+        }
+        .advantage-card h3 {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--text);
+            margin-bottom: 8px;
+        }
+        .advantage-card p {
+            color: var(--text-dim);
+            font-size: 14px;
+            line-height: 1.7;
+        }
+        /* ========== 精选视频模块 ========== */
+        #section-video {
+            background: var(--bg-section);
+        }
+        #section-video .section-container {
+            padding: 88px 0;
+        }
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+            margin-top: 48px;
+        }
+        .video-card {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: var(--radius-card);
+            overflow: hidden;
+            transition: var(--transition);
+            display: flex;
+            flex-direction: column;
+        }
+        .video-card:hover {
+            transform: translateY(-6px);
+            border-color: var(--primary-light);
+            box-shadow: var(--shadow);
+        }
+        .video-thumbnail {
+            position: relative;
+            height: 180px;
+            overflow: hidden;
+            display: block;
+        }
+        .video-cat {
+            position: absolute;
+            top: 12px;
+            left: 12px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            background: rgba(0, 0, 0, 0.6);
+            color: #fff;
+            font-size: 12px;
+            padding: 5px 12px;
+            border-radius: 50px;
+            backdrop-filter: blur(4px);
+            z-index: 2;
+        }
+        .play-btn {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 52px;
+            height: 52px;
+            background: rgba(0, 0, 0, 0.55);
+            border: 2px solid rgba(255, 255, 255, 0.5);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-size: 18px;
+            transition: var(--transition);
+            backdrop-filter: blur(4px);
+            z-index: 2;
+        }
+        .video-card:hover .play-btn {
+            background: var(--primary);
+            border-color: var(--primary);
+            transform: translate(-50%, -50%) scale(1.1);
+        }
+        .video-duration {
+            position: absolute;
+            right: 12px;
+            bottom: 12px;
+            background: rgba(0, 0, 0, 0.75);
+            color: #fff;
+            font-size: 12px;
+            padding: 4px 10px;
+            border-radius: 12px;
+            z-index: 2;
+        }
+        .video-info {
+            padding: 18px 20px 20px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+        .video-title {
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--text);
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            margin-bottom: 6px;
+        }
+        .video-desc {
+            color: var(--text-dim);
+            font-size: 14px;
+            line-height: 1.7;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            margin-bottom: 14px;
+            flex: 1;
+        }
+        .video-meta {
+            display: flex;
+            gap: 16px;
+            font-size: 13px;
+            color: var(--text-dim);
+            margin-bottom: 12px;
+        }
+        .video-meta span::before {
+            content: "▸";
+            margin-right: 4px;
+            color: var(--primary-light);
+        }
+        .video-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+        .tag-video {
+            background: var(--primary);
+            color: #fff;
+            font-size: 12px;
+            padding: 3px 10px;
+            border-radius: 20px;
+            font-weight: 500;
+        }
+        .tag {
+            background: rgba(255, 255, 255, 0.1);
+            color: var(--text-dim);
+            font-size: 12px;
+            padding: 3px 10px;
+            border-radius: 20px;
+        }
+        /* ========== 相关资讯模块 ========== */
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+            grid-auto-rows: 1fr;
+            margin-top: 32px;
+        }
+        .news-card {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: var(--radius-card);
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+            min-height: 240px;
+            transition: var(--transition);
+        }
+        .news-card:hover {
+            transform: translateY(-6px);
+            border-color: var(--primary-light);
+            box-shadow: var(--shadow);
+        }
+        .news-date {
+            color: var(--primary-light);
+            font-size: 13px;
+            margin-bottom: 10px;
+        }
+        .news-title {
+            font-size: 17px;
+            font-weight: 700;
+            color: var(--text);
+            line-height: 1.4;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            min-height: 48px;
+            margin-bottom: 8px;
+        }
+        .news-excerpt {
+            color: var(--text-dim);
+            font-size: 14px;
+            line-height: 1.7;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            flex: 1;
+            margin-bottom: 14px;
+        }
+        .news-link {
+            color: var(--text-light);
+            font-size: 14px;
+            font-weight: 500;
+            transition: color 0.3s;
+            margin-top: auto;
+            display: inline-block;
+        }
+        .news-link:hover {
+            color: var(--primary-light);
+        }
+        /* ========== FAQ 模块 ========== */
+        .faq-list {
+            max-width: 860px;
+            margin: 40px auto 0;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+        .faq-item {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: var(--radius-card);
+            padding: 20px 28px;
+            transition: var(--transition);
+        }
+        .faq-item:hover {
+            border-color: var(--primary-light);
+            box-shadow: 0 8px 28px rgba(255, 90, 43, 0.1);
+        }
+        .faq-question {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            cursor: pointer;
+            user-select: none;
+        }
+        .faq-question i {
+            color: var(--primary);
+            font-size: 18px;
+            width: 24px;
+            text-align: center;
+        }
+        .faq-question h4 {
+            color: var(--primary-light);
+            font-size: 16px;
+            font-weight: 700;
+            flex: 1;
+            line-height: 1.4;
+        }
+        .faq-toggle {
+            color: var(--text-dim);
+            font-size: 14px;
+            transition: transform 0.3s;
+            font-style: normal;
+        }
+        .faq-item.active .faq-toggle {
+            transform: rotate(45deg);
+        }
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease;
+            padding-left: 38px;
+        }
+        .faq-item.active .faq-answer {
+            max-height: 600px;
+            padding-top: 16px;
+            padding-bottom: 4px;
+        }
+        .faq-answer ul {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .faq-answer li {
+            color: var(--text-light);
+            font-size: 15px;
+            line-height: 1.8;
+            padding-left: 16px;
+            position: relative;
+        }
+        .faq-answer li::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 12px;
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: var(--primary-light);
+        }
+        /* ========== 评论模块 ========== */
+        #section-comment {
+            background: var(--bg-section);
+        }
+        .comment-wrapper {
+            display: flex;
+            gap: 32px;
+            margin-top: 40px;
+            max-width: 1200px;
+            margin-left: auto;
+            margin-right: auto;
+            align-items: flex-start;
+        }
+        .comment-form-area {
+            flex: 0 0 320px;
+        }
+        .comment-form-card {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: var(--radius-card);
+            padding: 28px;
+            position: sticky;
+            top: 96px;
+        }
+        .comment-form-card input,
+        .comment-form-card textarea {
+            width: 100%;
+            padding: 12px 16px;
+            border-radius: 16px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            color: var(--text);
+            font-size: 14px;
+            outline: none;
+            margin-bottom: 16px;
+            transition: var(--transition);
+            font-family: inherit;
+            resize: vertical;
+        }
+        .comment-form-card input:focus,
+        .comment-form-card textarea:focus {
+            border-color: var(--primary-light);
+            background: rgba(255, 255, 255, 0.07);
+        }
+        .comment-form-card input::placeholder,
+        .comment-form-card textarea::placeholder {
+            color: var(--text-dim);
+        }
+        .comment-form-card textarea {
+            min-height: 100px;
+        }
+        .comment-submit {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: var(--primary);
+            color: #fff;
+            border: none;
+            border-radius: 50px;
+            padding: 10px 24px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        .comment-submit:hover {
+            background: #E54A1A;
+            transform: translateY(-2px);
+        }
+        .comment-list-area {
+            flex: 1;
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: var(--radius-card);
+            padding: 28px;
+            max-height: 680px;
+            overflow-y: auto;
+        }
+        .comment-list-area::-webkit-scrollbar {
+            width: 4px;
+        }
+        .comment-list-area::-webkit-scrollbar-thumb {
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 4px;
+        }
+        .comment-item {
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            padding: 18px 0;
+            animation: fadeIn 0.5s ease both;
+        }
+        .comment-item:last-child {
+            border-bottom: none;
+        }
+        .comment-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 8px;
+        }
+        .comment-avatar {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-size: 16px;
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+        .comment-nick {
+            font-size: 15px;
+            font-weight: 600;
+            color: var(--text);
+            flex: 1;
+        }
+        .comment-time {
+            font-size: 12px;
+            color: var(--text-dim);
+        }
+        .comment-tags {
+            display: flex;
+            gap: 6px;
+            margin-bottom: 8px;
+        }
+        .comment-tags span {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            font-size: 12px;
+            padding: 2px 8px;
+            border-radius: 12px;
+            background: rgba(255, 255, 255, 0.06);
+            color: var(--text-dim);
+        }
+        .comment-content {
+            color: var(--text-light);
+            font-size: 14px;
+            line-height: 1.7;
+            margin-bottom: 10px;
+        }
+        .comment-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 13px;
+            color: var(--text-dim);
+        }
+        .comment-footer .reply-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            cursor: pointer;
+            transition: color 0.3s;
+        }
+        .comment-footer .reply-btn:hover {
+            color: var(--primary-light);
+        }
+        .comment-footer .like-info {
+            display: flex;
+            gap: 16px;
+        }
+        .comment-footer .like-info span {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+        }
+        .comment-more {
+            text-align: center;
+            color: var(--text-dim);
+            font-size: 13px;
+            padding: 14px 0 4px;
+            cursor: pointer;
+            transition: color 0.3s;
+        }
+        .comment-more:hover {
+            color: var(--primary-light);
+        }
+        /* ========== 页脚 ========== */
+        .footer {
+            background: rgba(0, 0, 0, 0.3);
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            padding: 44px 0;
+            text-align: center;
+            color: var(--text-dim);
+            font-size: 14px;
+        }
+        .footer .footer-logo {
+            font-size: 22px;
+            font-weight: 800;
+            color: var(--text);
+            margin-bottom: 6px;
+        }
+        .footer .footer-logo span {
+            color: var(--primary-light);
+        }
+        .footer p {
+            margin-top: 6px;
+            line-height: 1.6;
+        }
+        /* ========== 响应式适配 ========== */
+        @media (max-width: 1024px) {
+            .nav-menu {
+                gap: 20px;
+            }
+            .banner h1 {
+                font-size: 36px;
+            }
+            .monitor {
+                max-width: 400px;
+            }
+            .advantage-grid,
+            .video-grid,
+            .news-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .comment-wrapper {
+                flex-direction: column;
+            }
+            .comment-form-area {
+                flex: none;
+                width: 100%;
+            }
+            .comment-form-card {
+                position: static;
+            }
+        }
+        @media (max-width: 768px) {
+            body {
+                font-size: 16px;
+            }
+            .navbar .container {
+                padding: 0 16px;
+            }
+            .nav-menu {
+                gap: 14px;
+                font-size: 13px;
+            }
+            .logo-text {
+                font-size: 17px;
+            }
+            .banner {
+                min-height: auto;
+                height: auto;
+                padding: 100px 0 60px;
+            }
+            .banner .container {
+                flex-direction: column;
+                gap: 30px;
+            }
+            .banner-left {
+                text-align: center;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+            }
+            .banner-desc {
+                max-width: 100%;
+            }
+            .banner-btns {
+                justify-content: center;
+            }
+            .banner-right {
+                justify-content: center;
+                width: 100%;
+            }
+            .monitor {
+                max-width: 100%;
+            }
+            .advantage-grid,
+            .video-grid,
+            .news-grid {
+                grid-template-columns: 1fr;
+            }
+            .section-header h2 {
+                font-size: 28px;
+            }
+            .faq-question h4 {
+                font-size: 14px;
+            }
+            .faq-answer {
+                padding-left: 24px;
+            }
+            .comment-list-area {
+                max-height: 500px;
+            }
+        }
+        @media (max-width: 480px) {
+            .banner h1 {
+                font-size: 28px;
+            }
+            .banner-tag {
+                font-size: 12px;
+            }
+            .banner-btns .btn-primary,
+            .banner-btns .btn-ghost {
+                padding: 10px 20px;
+                font-size: 14px;
+            }
+            .video-thumbnail {
+                height: 160px;
+            }
+        }
+        /* ========== 滚动条美化 ========== */
+        ::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: rgba(255, 255, 255, 0.15);
+            border-radius: 3px;
+        }
+    </style>
+</head>
+<body>
+    <!-- ==================== 固定导航栏 ==================== -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M13.5 2.5c-5 0-9 4-9 9s4 9 9 9 9-4 9-9-4-9-9-9zm0 16c-3.9 0-7-3.1-7-7s3.1-7 7-7 7 3.1 7 7-3.1 7-7 7zm-1-11c-2.2 0-4 1.8-4 4s1.8 4 4 4 4-1.8 4-4-1.8-4-4-4z"/>
+                    </svg>
+                </div>
+                <div class="logo-text">六间房<span>官网</span></div>
+            </div>
+            <div class="nav-menu">
+                <a href="#section-banner" class="active">首页</a>
+                <a href="#section-video">直播</a>
+                <a href="#section-news">资讯</a>
+                <a href="#section-faq">帮助</a>
+                <a href="#section-comment">留言</a>
+            </div>
+        </div>
+    </nav>
+    <!-- ==================== 首屏 Banner 区域 ==================== -->
+    <header class="banner" id="section-banner">
+        <div class="container">
+            <div class="banner-left">
+                <div class="banner-tag"><i>✨</i> 全新升级 · 更流畅 · 更精彩</div>
+                <h1>公与媳伦理高清<em> · </em>开启娱乐直播新时代</h1>
+                <p class="banner-desc">真正的快乐，是打开六间房的那一刻。这里聚集了千万热爱生活、乐于分享的伙伴，每天都在创造新鲜有趣的内容。</p>
+                <div class="banner-tags">
+                    <span>🎯 高清流畅</span>
+                    <span>💬 实时弹幕</span>
+                    <span>🎉 海量主播</span>
+                    <span>🔥 热门推荐</span>
+                </div>
+                <div class="banner-btns">
+                    <a href="#section-video" class="btn-primary">▶ 立即观看</a>
+                    <a href="#!" class="btn-ghost">⬇ 下载客户端</a>
+                </div>
+            </div>
+            <div class="banner-right">
+                <div class="monitor">
+                    <div class="monitor-status">
+                        <i></i><i></i><i></i>
+                        <span class="monitor-address">https://www.6.cn</span>
+                        <span style="width:60px;"></span>
+                    </div>
+                    <div class="monitor-body">
+                        <div class="monitor-left">
+                            <div class="app-icon">6</div>
+                            <span class="app-name">六间房</span>
+                        </div>
+                        <div class="monitor-center">
+                            <svg viewBox="0 0 120 120">
+                                <circle cx="60" cy="60" r="48" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="8" />
+                                <circle cx="60" cy="60" r="48" fill="none" stroke="#FF5A2B" stroke-width="8" stroke-linecap="round" stroke-dasharray="251.2" stroke-dashoffset="88" transform="rotate(-90 60 60)">
+                                    <animateTransform attributeName="transform" type="rotate" from="-90 60 60" to="270 60 60" dur="3s" repeatCount="indefinite" />
+                                </circle>
+                                <text x="60" y="64" text-anchor="middle" fill="#fff" font-size="18" font-weight="bold">65%</text>
+                            </svg>
+                        </div>
+                        <div class="monitor-right">
+                            <div class="data-item"><span>在线人数</span><span>1.2w</span></div>
+                            <div class="data-item"><span>当前主播</span><span>284</span></div>
+                            <div class="data-item"><span>平台热度</span><span>98%</span></div>
+                            <div class="data-item"><span>平均画质</span><span>超清</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- ==================== 核心优势模块 ==================== -->
+    <section id="section-advantage">
+        <div class="container section-container">
+            <div class="section-header">
+                <h2>为什么选择<em>公与媳伦理高清</em></h2>
+                <p>以技术创新驱动，以用户体验为中心</p>
+            </div>
+            <div class="advantage-grid">
+                <div class="advantage-card">
+                    <div class="advantage-icon">🎬</div>
+                    <h3>极致高清画质</h3>
+                    <p>采用新一代编解码与传输调度技术，提供1080P全高清分辨率，打造影院级沉浸观看体验。</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon">⚡</div>
+                    <h3>毫秒级低延迟</h3>
+                    <p>自研全球加速节点，信号延迟控制在毫秒级别，让弹幕与互动实时触达，零卡顿零等待。</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon">🌈</div>
+                    <h3>多元内容矩阵</h3>
+                    <p>音乐、舞蹈、户外、游戏、美食、旅行等超过20个垂直品类，每个人都能找到自己的兴趣圈层。</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon">💝</div>
+                    <h3>温暖社区生态</h3>
+                    <p>数千万注册用户、数十万活跃主播，老粉新欢在这里热情交流，每天都涌现出道不尽的暖心互动故事。</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon">🛡️</div>
+                    <h3>安全可靠平台</h3>
+                    <p>多重安全管理架构护航，人工+AI双重审核24小时在线，坚持绿色直播，传递正向价值。</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon">📱</div>
+                    <h3>全端无缝交互</h3>
+                    <p>手机、平板、PC、TV多端覆盖，账号同步、弹幕同步、打赏同步，随时随地都能一起嗨。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ==================== 精选视频模块 ==================== -->
+    <section id="section-video">
+        <div class="container section-container">
+            <div class="section-header">
+                <h2>本周<em>热门推荐</em></h2>
+                <p>暖春三月，精选好戏不断档，你想要的精彩都在这</p>
+            </div>
+            <div class="video-grid">
+                <!-- 视频 1 -->
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background: linear-gradient(135deg, #FF5A2B, #FF8A5C);">
+                        <span class="video-cat">🎵 音乐</span>
+                        <div class="play-btn">▶</div>
+                        <span class="video-duration">24:16</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">城市云端音乐会 · 春季限定版</h3>
+                        <p class="video-desc">华灯初上时，我们在城市之巅为你带来一场沉浸式户外音乐会。吉他、手鼓与晚风相伴，治愈每一个都市夜归人。</p>
+                        <div class="video-meta"><span>2.3w 播放</span><span>1286 赞</span></div>
+                        <div class="video-tags"><span class="tag-video">编辑精选</span><span class="tag">现场</span><span class="tag">Live</span></div>
+                    </div>
+                </div>
+                <!-- 视频 2 -->
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background: linear-gradient(135deg, #1B8454, #32A87C);">
+                        <span class="video-cat">🏕️ 户外</span>
+                        <div class="play-btn">▶</div>
+                        <span class="video-duration">38:42</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">徒步川西｜穿越云海与星河</h3>
+                        <p class="video-desc">跟随镜头走进川西秘境，雪山、云海、星空。主播全程徒步露宿，带你看最原始的风景，感受大自然的震撼。</p>
+                        <div class="video-meta"><span>5.8w 播放</span><span>2890 赞</span></div>
+                        <div class="video-tags"><span class="tag-video">热门</span><span class="tag">徒步</span><span class="tag">川西</span></div>
+                    </div>
+                </div>
+                <!-- 视频 3 -->
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background: linear-gradient(135deg, #6B34D9, #9B6EF3);">
+                        <span class="video-cat">💃 舞蹈</span>
+                        <div class="play-btn">▶</div>
+                        <span class="video-duration">05:58</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">热舞青春｜全城街舞挑战赛冠军队</h3>
+                        <p class="video-desc">零差评的神级舞台现场！街舞冠军团队燃炸全场。从选曲到编舞都充满了巧思，来看后浪们如何释放荷尔蒙。</p>
+                        <div class="video-meta"><span>8.1w 播放</span><span>4512 赞</span></div>
+                        <div class="video-tags"><span class="tag-video">炸场</span><span class="tag">街舞</span><span class="tag">冠军</span></div>
+                    </div>
+                </div>
+                <!-- 视频 4 -->
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background: linear-gradient(135deg, #B44B2B, #E06A46);">
+                        <span class="video-cat">🎮 游戏</span>
+                        <div class="play-btn">▶</div>
+                        <span class="video-duration">1:22:07</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">王者荣耀全民赛·主播巅峰决战</h3>
+                        <p class="video-desc">六间房平台主播内测赛完整回顾!五杀、翻盘、极限守家，每一帧都是名场面。戳进来一起见证冠军诞生！</p>
+                        <div class="video-meta"><span>12.4w 播放</span><span>8532 赞</span></div>
+                        <div class="video-tags"><span class="tag-video">巅峰赛</span><span class="tag">王者</span><span class="tag">主播</span></div>
+                    </div>
+                </div>
+                <!-- 视频 5 -->
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background: linear-gradient(135deg, #E8A23A, #F5C26B);">
+                        <span class="video-cat">🍜 美食</span>
+                        <div class="play-btn">▶</div>
+                        <span class="video-duration">18:22</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">深夜食堂｜巷子深处的三十种味道</h3>
+                        <p class="video-desc">穿越大街小巷，寻找城市里最暖胃的深夜味道。老板说：一碗面，也值得认真对待。看着就饿了。</p>
+                        <div class="video-meta"><span>3.2w 播放</span><span>1780 赞</span></div>
+                        <div class="video-tags"><span class="tag-video">深夜</span><span class="tag">美食</span><span class="tag">烟火气</span></div>
+                    </div>
+                </div>
+                <!-- 视频 6 -->
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background: linear-gradient(135deg, #2B6EB4, #4A9CE8);">
+                        <span class="video-cat">🌆 城市</span>
+                        <div class="play-btn">▶</div>
+                        <span class="video-duration">12:08</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">夜游外滩｜魔都不夜城的视觉奇旅</h3>
+                        <p class="video-desc">从外滩到陆家嘴，镜头穿过霓虹与江风。带你换个角度领略魔都之夜，感受流光溢彩的城市心跳。</p>
+                        <div class="video-meta"><span>6.6w 播放</span><span>3214 赞</span></div>
+                        <div class="video-tags"><span class="tag-video">城市</span><span class="tag">夜景</span><span class="tag">外滩</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ==================== 相关资讯模块 ==================== -->
+    <section id="section-news">
+        <div class="container section-container">
+            <div class="section-header">
+                <h2>相关资讯</h2>
+                <p>了解公与媳伦理高清新鲜动态，掌握平台运营新动作</p>
+                <div class="section-divider"></div>
+            </div>
+            <div class="news-grid">
+                <!-- 资讯 1（最新） -->
+                <div class="news-card">
+                    <div class="news-date">2026-03-14</div>
+                    <h3 class="news-title">六间房2026年度盛典启幕，全新IP玩法正式曝光</h3>
+                    <p class="news-excerpt">投入千万资源打造超级直播盛典，全新赛制与明星阵容同步公开，邀你共创年度名场面。</p>
+                    <a href="#!" class="news-link">查看详情 →</a>
+                </div>
+                <!-- 资讯 2 -->
+                <div class="news-card">
+                    <div class="news-date">2026-03-02</div>
+                    <h3 class="news-title">六间房移动端全面升级，交互体验再提速</h3>
+                    <p class="news-excerpt">新版APP视觉语言与文化契合度全面提升，增强补帧技术优化移动端起播速度。</p>
+                    <a href="#!" class="news-link">查看详情 →</a>
+                </div>
+                <!-- 资讯 3 -->
+                <div class="news-card">
+                    <div class="news-date">2026-02-18</div>
+                    <h3 class="news-title">主播公益助农行动收官，扶贫直播间累计破亿</h3>
+                    <p class="news-excerpt">2月收官场直播人气爆棚，好物推荐官们助力地方特产走出大山。</p>
+                    <a href="#!" class="news-link">查看详情 →</a>
+                </div>
+                <!-- 资讯 4 -->
+                <div class="news-card">
+                    <div class="news-date">2026-02-05</div>
+                    <h3 class="news-title">六间房发布“星火”主播成长扶持新计划</h3>
+                    <p class="news-excerpt">为新人主播提供流量扶持与专业培训，让每一份热爱都有发光的机会。</p>
+                    <a href="#!" class="news-link">查看详情 →</a>
+                </div>
+                <!-- 资讯 5 -->
+                <div class="news-card">
+                    <div class="news-date">2026-01-22</div>
+                    <h3 class="news-title">六间房与多家头部MCN达成年度内容合作</h3>
+                    <p class="news-excerpt">共探直播内容生态全新边界，联合孵化更具品质的娱乐化直播IP。</p>
+                    <a href="#!" class="news-link">查看详情 →</a>
+                </div>
+                <!-- 资讯 6 -->
+                <div class="news-card">
+                    <div class="news-date">2026-01-10</div>
+                    <h3 class="news-title">年度十大主播名单终揭晓，人气峰值全网破记录</h3>
+                    <p class="news-excerpt">颁奖盛典全程直播总观看量突破千万，年度十强主播实力展现平台生命力。</p>
+                    <a href="#!" class="news-link">查看详情 →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ==================== 常见问题 FAQ 模块 ==================== -->
+    <section id="section-faq">
+        <div class="container section-container">
+            <div class="section-header">
+                <h2>常见<em>问题解答</em></h2>
+                <p>你想知道的都在这里，我们为你一一解答</p>
+            </div>
+            <div class="faq-list">
+                <!-- FAQ 1 -->
+                <div class="faq-item active">
+                    <div class="faq-question">
+                        <i class="fa-solid fa-circle-question"></i>
+                        <h4>六间房平台是何时成立的？</h4>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <ul>
+                            <li>六间房成立于2006年，是国内最早的网络视频平台之一。</li>
+                            <li>创始人刘岩带领团队在北京启动创业，最初主打用户生成视频分享。</li>
+                            <li>2008年前后，平台率先尝试视频直播功能，逐步转型为秀场直播模式。</li>
+                            <li>经过多年运营，六间房积累了稳定的用户基础，成为视频直播行业的老牌玩家。</li>
+                            <li>平台始终顺应技术迭代，从PC互联网时代延伸至移动端，焕发全新生机。</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- FAQ 2 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <i class="fa-solid fa-circle-question"></i>
+                        <h4>品牌名“六间房”有什么特殊含义？</h4>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <ul>
+                            <li>名称灵感源自老北京四合院里的“六间大瓦房”，体现质朴亲切的生活气息。</li>
+                            <li>“六”在中国文化中代表顺遂与吉祥，朗朗上口便于口碑传播。</li>
+                            <li>使用“房”字强化归属感，让普通用户自然产生“回家”般的亲切体验。</li>
+                            <li>英文域名“6.cn”简短凝练，与中文品牌完美呼应，在早期互联网便有极高辨识度。</li>
+                            <li>品牌名承载着草根娱乐精神，拉近了产品与大众用户之间的心理距离。</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- FAQ 3 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <i class="fa-solid fa-circle-question"></i>
+                        <h4>六间房在直播行业处于怎样的行业地位？</h4>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <ul>
+                            <li>六间房是中国视频直播领域的开拓者之一，与众多头部平台同期起步。</li>
+                            <li>在PC时代，平台凭借秀场直播模式跻身行业第一梯队，积累大量忠实用户。</li>
+                            <li>六间房以实时互动为核心特色，形成了风格独特的社区文化。</li>
+                            <li>移动互联网浪潮中，平台积极转型，推出新版移动端并持续优化内容生态。</li>
+                            <li>被业界视为研究中国直播演变史的“活化石”，具有极高的行业参考坐标意义。</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- FAQ 4 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <i class="fa-solid fa-circle-question"></i>
+                        <h4>六间房平台上主要有哪些直播内容品类？</h4>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <ul>
+                            <li>音乐类直播是六间房的传统强势品类，覆盖流行、国风、民谣等多种曲风。</li>
+                            <li>舞蹈区汇聚了大量才艺主播，以爵士、民族与街舞为主，观赏性极强。</li>
+                            <li>户外直播近年异军突起，主播带领观众穿梭山河湖海、城市人间。</li>
+                            <li>游戏专区涵盖棋牌休闲与热门竞技类手游，互动氛围轻松热络。</li>
+                            <li>生活、美食、宠物等泛娱乐类内容持续拓展，满足多元好奇心。</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- FAQ 5 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <i class="fa-solid fa-circle-question"></i>
+                        <h4>六间房如何保障直播内容的合规与安全？</h4>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <ul>
+                            <li>平台构建了AI智能预审与人工复核的双重安全网，覆盖全量直播流。</li>
+                            <li>所有主播实行实名制入驻，并在开播前完成人像核验与资质审核。</li>
+                            <li>日常巡场团队7×24小时在线，对违规内容即时处置，防微杜渐。</li>
+                            <li>建立用户举报快速响应通道，鼓励社区共同参与监督。</li>
+                            <li>依据监管要求，所有直播回看全程存档备查，实现完整可追溯链条。</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- FAQ 6 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <i class="fa-solid fa-circle-question"></i>
+                        <h4>六间房的用户群体有什么突出特点？</h4>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <ul>
+                            <li>草根用户构成平台的底盘，整体功能设计强调无门槛、易上手。</li>
+                            <li>年龄层覆盖广泛，25岁至40岁中坚群体占比最高。</li>
+                            <li>下沉市场用户活跃度高，平台内容充满市井烟火气与真实感。</li>
+                            <li>老粉与主播之间黏性极强，常自发形成粉丝社群，氛围热烈融洽。</li>
+                            <li>使用高峰集中在晚间黄金时段，用户平均观看时长在行业中居于前列。</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ==================== 评论留言模块 ==================== -->
+    <section id="section-comment">
+        <div class="container section-container">
+            <div class="section-header">
+                <h2>用户<em>留言板</em></h2>
+                <p>分享你的追看心情，一起聊聊站内那些精彩故事</p>
+                <div class="section-divider"></div>
+            </div>
+            <div class="comment-wrapper">
+                <!-- 左侧：发布留言表单区 -->
+                <div class="comment-form-area">
+                    <div class="comment-form-card">
+                        <input type="text" placeholder="你的昵称" maxlength="16">
+                        <textarea placeholder="写下你对本站剧集、功能的看法与建议..."></textarea>
+                        <button class="comment-submit" type="button">↑ 发布留言</button>
+                    </div>
+                </div>
+                <!-- 右侧：历史评论滚动列表区 -->
+                <div class="comment-list-area">
+                    <!-- 评论 1 -->
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="comment-avatar">烟</div>
+                            <span class="comment-nick">烟雨任平生</span>
+                            <span class="comment-time">2026-03-14 20:42</span>
+                        </div>
+                        <div class="comment-tags"><span>🔥 热议</span></div>
+                        <p class="comment-content">音乐区最近也太卷了吧，每晚都有神仙live，六间房是懂观众耳朵的！</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn">↩ 回复</span>
+                            <div class="like-info"><span>👍 326</span><span>💬 18</span></div>
+                        </div>
+                    </div>
+                    <!-- 评论 2 -->
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="comment-avatar">墨</div>
+                            <span class="comment-nick">墨染青衣</span>
+                            <span class="comment-time">2026-03-14 19:23</span>
+                        </div>
+                        <div class="comment-tags"><span>🎬 热门</span></div>
+                        <p class="comment-content">预告里那个新综艺感觉很有意思，蹲一个上线时间，希望别跳票啊~</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn">↩ 回复</span>
+                            <div class="like-info"><span>👍 213</span><span>💬 10</span></div>
+                        </div>
+                    </div>
+                    <!-- 评论 3 -->
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="comment-avatar">北</div>
+                            <span class="comment-nick">北岛向南</span>
+                            <span class="comment-time">2026-03-14 18:05</span>
+                        </div>
+                        <div class="comment-tags"><span>💬 讨论</span></div>
+                        <p class="comment-content">户外区最近更新的雪山徒步太治愈了，隔着屏幕都感受到了雪山冷冽的风。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn">↩ 回复</span>
+                            <div class="like-info"><span>👍 189</span><span>💬 24</span></div>
+                        </div>
+                    </div>
+                    <!-- 评论 4 -->
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="comment-avatar">晓</div>
+                            <span class="comment-nick">晓风残月</span>
+                            <span class="comment-time">2026-03-14 16:41</span>
+                        </div>
+                        <div class="comment-tags"><span>🎬 精彩</span></div>
+                        <p class="comment-content">年度盛典的场馆看起来好酷！隔着屏幕都能感到现场氛围爆棚，路人粉转正。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn">↩ 回复</span>
+                            <div class="like-info"><span>👍 160</span><span>💬 9</span></div>
+                        </div>
+                    </div>
+                    <!-- 评论 5 -->
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="comment-avatar">星</div>
+                            <span class="comment-nick">星光漫游者</span>
+                            <span class="comment-time">2026-03-14 15:09</span>
+                        </div>
+                        <div class="comment-tags"><span>👍 好评</span></div>
+                        <p class="comment-content">新人主播们颜值和才艺都好高！这个平台越来越有看头了，推荐给朋友。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn">↩ 回复</span>
+                            <div class="like-info"><span>👍 143</span><span>💬 7</span></div>
+                        </div>
+                    </div>
+                    <!-- 评论 6 -->
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="comment-avatar">流</div>
+                            <span class="comment-nick">流光飞舞</span>
+                            <span class="comment-time">2026-03-14 13:27</span>
+                        </div>
+                        <div class="comment-tags"><span>💬 讨论</span></div>
+                        <p class="comment-content">强烈建议增加一个音频电台区！有时候不方便看画面但想挂着听声音。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn">↩ 回复</span>
+                            <div class="like-info"><span>👍 91</span><span>💬 15</span></div>
+                        </div>
+                    </div>
+                    <!-- 评论 7 -->
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="comment-avatar">夜</div>
+                            <span class="comment-nick">夜色撩人</span>
+                            <span class="comment-time">2026-03-14 11:52</span>
+                        </div>
+                        <div class="comment-tags"><span>🔥 热议</span></div>
+                        <p class="comment-content">有些主播的灯光布景是真不戳，看着很舒服，画质感人。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn">↩ 回复</span>
+                            <div class="like-info"><span>👍 77</span><span>💬 6</span></div>
+                        </div>
+                    </div>
+                    <!-- 评论 8 -->
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="comment-avatar">半</div>
+                            <span class="comment-nick">半夏微凉</span>
+                            <span class="comment-time">2026-03-14 10:30</span>
+                        </div>
+                        <div class="comment-tags"><span>🎬 精彩</span></div>
+                        <p class="comment-content">游戏区的民竞赛总能整出新活，主播边打边唠嗑太欢乐了，下饭必备。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn">↩ 回复</span>
+                            <div class="like-info"><span>👍 68</span><span>💬 4</span></div>
+                        </div>
+                    </div>
+                    <!-- 评论 9 -->
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="comment-avatar">梨</div>
+                            <span class="comment-nick">梨花落落</span>
+                            <span class="comment-time">2026-03-14 08:19</span>
+                        </div>
+                        <div class="comment-tags"><span>💬 讨论</span></div>
+                        <p class="comment-content">希望手机端也能看4K画质，现在5G都普及了，网速完全没问题！</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn">↩ 回复</span>
+                            <div class="like-info"><span>👍 52</span><span>💬 12</span></div>
+                        </div>
+                    </div>
+                    <!-- 评论 10 -->
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="comment-avatar">沉</div>
+                            <span class="comment-nick">沉梦听雨</span>
+                            <span class="comment-time">2026-03-13 23:48</span>
+                        </div>
+                        <div class="comment-tags"><span>👍 好评</span></div>
+                        <p class="comment-content">看到以前关注的小主播现在粉丝破万了，老母亲般欣慰，六间房真的孵化了不少人。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn">↩ 回复</span>
+                            <div class="like-info"><span>👍 45</span><span>💬 3</span></div>
+                        </div>
+                    </div>
+                    <!-- 评论 11 -->
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="comment-avatar">柚</div>
+                            <span class="comment-nick">柚子茶茶</span>
+                            <span class="comment-time">2026-03-13 22:01</span>
+                        </div>
+                        <div class="comment-tags"><span>🔥 热议</span></div>
+                        <p class="comment-content">首页推荐算法的进步有目共睹，最近推的舞蹈区小姐姐一个比一个厉害！</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn">↩ 回复</span>
+                            <div class="like-info"><span>👍 39</span><span>💬 5</span></div>
+                        </div>
+                    </div>
+                    <!-- 评论 12 -->
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="comment-avatar">风</div>
+                            <span class="comment-nick">风中追风</span>
+                            <span class="comment-time">2026-03-13 20:36</span>
+                        </div>
+                        <div class="comment-tags"><span>💬 讨论</span></div>
+                        <p class="comment-content">每个直播间都能看到管理秒回弹幕，不管人气高低都一视同仁，细节好评。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn">↩ 回复</span>
+                            <div class="like-info"><span>👍 33</span><span>💬 2</span></div>
+                        </div>
+                    </div>
+                    <!-- 评论 13 -->
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="comment-avatar">梦</div>
+                            <span class="comment-nick">梦里看花</span>
+                            <span class="comment-time">2026-03-13 19:12</span>
+                        </div>
+                        <div class="comment-tags"><span>🎬 精彩</span></div>
+                        <p class="comment-content">新主播pk赛好刺激呀，大家都好拼，观众老爷们疯狂刷礼物哈哈。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn">↩ 回复</span>
+                            <div class="like-info"><span>👍 28</span><span>💬 8</span></div>
+                        </div>
+                    </div>
+                    <!-- 评论 14 -->
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="comment-avatar">鹿</div>
+                            <span class="comment-nick">鹿角巷里</span>
+                            <span class="comment-time">2026-03-13 17:28</span>
+                        </div>
+                        <div class="comment-tags"><span>👍 好评</span></div>
+                        <p class="comment-content">看了年会回放更加期待今年的年度盛典了，舞台灯光一年比一年炸！</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn">↩ 回复</span>
+                            <div class="like-info"><span>👍 25</span><span>💬 4</span></div>
+                        </div>
+                    </div>
+                    <!-- 评论 15 -->
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="comment-avatar">辰</div>
+                            <span class="comment-nick">辰星若海</span>
+                            <span class="comment-time">2026-03-13 15:47</span>
+                        </div>
+                        <div class="comment-tags"><span>💬 讨论</span></div>
+                        <p class="comment-content">弹幕氛围很友好，好几次看到陌生人互相安慰，真是有温度的平台。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn">↩ 回复</span>
+                            <div class="like-info"><span>👍 22</span><span>💬 1</span></div>
+                        </div>
+                    </div>
+                    <!-- 评论 16 -->
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="comment-avatar">沐</div>
+                            <span class="comment-nick">沐雨橙风</span>
+                            <span class="comment-time">2026-03-13 13:30</span>
+                        </div>
+                        <div class="comment-tags"><span>🔥 热议</span></div>
+                        <p class="comment-content">跪求分区版主推荐更多宝藏主播，每次逛半天都不知道该点进哪个直播间！</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn">↩ 回复</span>
+                            <div class="like-info"><span>👍 20</span><span>💬 6</span></div>
+                        </div>
+                    </div>
+                    <!-- 评论 17 -->
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="comment-avatar">安</div>
+                            <span class="comment-nick">安然入梦</span>
+                            <span class="comment-time">2026-03-13 11:22</span>
+                        </div>
+                        <div class="comment-tags"><span>👍 好评</span></div>
+                        <p class="comment-content">消息通知很及时，关注的直播间一开播就收到提醒，再也不怕错过了！</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn">↩ 回复</span>
+                            <div class="like-info"><span>👍 17</span><span>💬 3</span></div>
+                        </div>
+                    </div>
+                    <!-- 评论 18 -->
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="comment-avatar">离</div>
+                            <span class="comment-nick">离原之草</span>
+                            <span class="comment-time">2026-03-13 09:45</span>
+                        </div>
+                        <div class="comment-tags"><span>💬 讨论</span></div>
+                        <p class="comment-content">有时候会闪退，希望技术小哥哥修一下，其他体验都非常完美！</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn">↩ 回复</span>
+                            <div class="like-info"><span>👍 15</span><span>💬 8</span></div>
+                        </div>
+                    </div>
+                    <!-- 评论 19 -->
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="comment-avatar">江</div>
+                            <span class="comment-nick">江月何年</span>
+                            <span class="comment-time">2026-03-13 08:33</span>
+                        </div>
+                        <div class="comment-tags"><span>🎬 精彩</span></div>
+                        <p class="comment-content">深夜来看美食区下饭，主播吃得太香了，口水流了一键盘哈哈。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn">↩ 回复</span>
+                            <div class="like-info"><span>👍 14</span><span>💬 2</span></div>
+                        </div>
+                    </div>
+                    <!-- 评论 20 -->
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="comment-avatar">晴</div>
+                            <span class="comment-nick">晴空万里</span>
+                            <span class="comment-time">2026-03-12 23:55</span>
+                        </div>
+                        <div class="comment-tags"><span>🔥 热议</span></div>
+                        <p class="comment-content">首页推的那个户外主播真的野！直接煮雪水喝，隔着镜头都觉得冰凉刺激。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn">↩ 回复</span>
+                            <div class="like-info"><span>👍 12</span><span>💬 5</span></div>
+                        </div>
+                    </div>
+                    <!-- 评论 21 -->
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="comment-avatar">澜</div>
+                            <span class="comment-nick">澜庭旧梦</span>
+                            <span class="comment-time">2026-03-12 22:18</span>
+                        </div>
+                        <div class="comment-tags"><span>👍 好评</span></div>
+                        <p class="comment-content">新版本的APP流畅度好了很多，切直播间都不卡了，继续加油！</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn">↩ 回复</span>
+                            <div class="like-info"><span>👍 9</span><span>💬 0</span></div>
+                        </div>
+                    </div>
+                    <!-- 评论 22 -->
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="comment-avatar">书</div>
+                            <span class="comment-nick">书香满园</span>
+                            <span class="comment-time">2026-03-12 20:49</span>
+                        </div>
+                        <div class="comment-tags"><span>💬 讨论</span></div>
+                        <p class="comment-content">比较期待六间房能做一些垂类的综艺IP，现在直播+综艺的模式很火。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn">↩ 回复</span>
+                            <div class="like-info"><span>👍 8</span><span>💬 4</span></div>
+                        </div>
+                    </div>
+                    <!-- 评论 23 -->
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="comment-avatar">阙</div>
+                            <span class="comment-nick">阙歌听雨</span>
+                            <span class="comment-time">2026-03-12 18:30</span>
+                        </div>
+                        <div class="comment-tags"><span>🎬 精彩</span></div>
+                        <p class="comment-content">刚看完滑雪直播，主播技术一流，从山顶冲下来的那一下太爽了！</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn">↩ 回复</span>
+                            <div class="like-info"><span>👍 7</span><span>💬 1</span></div>
+                        </div>
+                    </div>
+                    <!-- 评论 24 -->
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="comment-avatar">愿</div>
+                            <span class="comment-nick">愿闻其详</span>
+                            <span class="comment-time">2026-03-12 16:10</span>
+                        </div>
+                        <div class="comment-tags"><span>🔥 热议</span></div>
+                        <p class="comment-content">每天中午12点抢5折吃播套餐券，竟然真的抢到了！一边看直播一边点外卖美滋滋。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn">↩ 回复</span>
+                            <div class="like-info"><span>👍 6</span><span>💬 0</span></div>
+                        </div>
+                    </div>
+                    <!-- 评论 25 -->
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="comment-avatar">归</div>
+                            <span class="comment-nick">归海一鸣</span>
+                            <span class="comment-time">2026-03-12 13:26</span>
+                        </div>
+                        <div class="comment-tags"><span>💬 讨论</span></div>
+                        <p class="comment-content">要是能在直播间加一个小游戏互动环节就好了，光看不过瘾哈哈。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn">↩ 回复</span>
+                            <div class="like-info"><span>👍 5</span><span>💬 3</span></div>
+                        </div>
+                    </div>
+                    <!-- 评论 26 -->
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="comment-avatar">暖</div>
+                            <span class="comment-nick">暖阳初升</span>
+                            <span class="comment-time">2026-03-12 11:08</span>
+                        </div>
+                        <div class="comment-tags"><span>👍 好评</span></div>
+                        <p class="comment-content">充值的礼物特效越来越精致了，火箭升空的那一下是真的帅，值！</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn">↩ 回复</span>
+                            <div class="like-info"><span>👍 4</span><span>💬 2</span></div>
+                        </div>
+                    </div>
+                    <!-- 评论 27 -->
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="comment-avatar">叶</div>
+                            <span class="comment-nick">叶落知秋</span>
+                            <span class="comment-time">2026-03-12 09:41</span>
+                        </div>
+                        <div class="comment-tags"><span>🎬 精彩</span></div>
+                        <p class="comment-content">年度十大主播里有两个是我从几百粉看到几十万粉的，真的时代变了哈哈哈。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn">↩ 回复</span>
+                            <div class="like-info"><span>👍 3</span><span>💬 1</span></div>
+                        </div>
+                    </div>
+                    <!-- 评论 28 -->
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="comment-avatar">温</div>
+                            <span class="comment-nick">温柔一刀</span>
+                            <span class="comment-time">2026-03-12 08:15</span>
+                        </div>
+                        <div class="comment-tags"><span>🔥 热议</span></div>
+                        <p class="comment-content">最近直播间卡顿频率降低了，给技术团队点赞！希望继续保持！</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn">↩ 回复</span>
+                            <div class="like-info"><span>👍 2</span><span>💬 0</span></div>
+                        </div>
+                    </div>
+                    <!-- 评论 29 -->
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="comment-avatar">茶</div>
+                            <span class="comment-nick">茶蘼花开</span>
+                            <span class="comment-time">2026-03-11 22:58</span>
+                        </div>
+                        <div class="comment-tags"><span>💬 讨论</span></div>
+                        <p class="comment-content">很喜欢看主播唱经典老歌，六间房的老歌直播区是宝藏，每晚准时打卡。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn">↩ 回复</span>
+                            <div class="like-info"><span>👍 2</span><span>💬 1</span></div>
+                        </div>
+                    </div>
+                    <!-- 评论 30 -->
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="comment-avatar">清</div>
+                            <span class="comment-nick">清风徐来</span>
+                            <span class="comment-time">2026-03-11 21:20</span>
+                        </div>
+                        <div class="comment-tags"><span>👍 好评</span></div>
+                        <p class="comment-content">之前官方客服处理问题的速度很快，态度也特别好，很加分。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn">↩ 回复</span>
+                            <div class="like-info"><span>👍 1</span><span>💬 0</span></div>
+                        </div>
+                    </div>
+                    <!-- 评论 31 -->
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="comment-avatar">渡</div>
+                            <span class="comment-nick">渡口等风</span>
+                            <span class="comment-time">2026-03-11 19:05</span>
+                        </div>
+                        <div class="comment-tags"><span>🔥 热议</span></div>
+                        <p class="comment-content">从13年就看到六间房了，真是承载了整个青春的地方，支持你们！</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn">↩ 回复</span>
+                            <div class="like-info"><span>👍 1</span><span>💬 1</span></div>
+                        </div>
+                    </div>
+                    <!-- 评论 32 -->
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="comment-avatar">雪</div>
+                            <span class="comment-nick">雪落无声</span>
+                            <span class="comment-time">2026-03-11 17:33</span>
+                        </div>
+                        <div class="comment-tags"><span>💬 讨论</span></div>
+                        <p class="comment-content">希望以后能多一些明星连麦活动！想看主播和爱豆同台飙戏。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn">↩ 回复</span>
+                            <div class="like-info"><span>👍 0</span><span>💬 2</span></div>
+                        </div>
+                    </div>
+                    <!-- 评论 33 -->
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="comment-avatar">墨</div>
+                            <span class="comment-nick">墨白相间</span>
+                            <span class="comment-time">2026-03-11 15:44</span>
+                        </div>
+                        <div class="comment-tags"><span>🎬 精彩</span></div>
+                        <p class="comment-content">刚刚看到一个老外主播在六间房唱中文歌，字正腔圆，直接震惊！</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn">↩ 回复</span>
+                            <div class="like-info"><span>👍 0</span><span>💬 1</span></div>
+                        </div>
+                    </div>
+                    <!-- 评论 34 -->
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="comment-avatar">白</div>
+                            <span class="comment-nick">白云千载</span>
+                            <span class="comment-time">2026-03-11 13:12</span>
+                        </div>
+                        <div class="comment-tags"><span>🔥 热议</span></div>
+                        <p class="comment-content">总感觉六间房在直播之外应该走更多泛娱乐路线，蛋糕还能做大很多。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn">↩ 回复</span>
+                            <div class="like-info"><span>👍 0</span><span>💬 3</span></div>
+                        </div>
+                    </div>
+                    <!-- 评论 35 -->
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="comment-avatar">陌</div>
+                            <span class="comment-nick">陌上花开</span>
+                            <span class="comment-time">2026-03-11 11:28</span>
+                        </div>
+                        <div class="comment-tags"><span>👍 好评</span></div>
+                        <p class="comment-content">这个社区氛围真的难得，大家都很友善，管理也勤快。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn">↩ 回复</span>
+                            <div class="like-info"><span>👍 0</span><span>💬 0</span></div>
+                        </div>
+                    </div>
+                    <!-- 评论 36 -->
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="comment-avatar">行</div>
+                            <span class="comment-nick">行者无疆</span>
+                            <span class="comment-time">2026-03-11 09:50</span>
+                        </div>
+                        <div class="comment-tags"><span>💬 讨论</span></div>
+                        <p class="comment-content">希望大数据能更懂我一点，推荐更多冷门但优质的新人主播！</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn">↩ 回复</span>
+                            <div class="like-info"><span>👍 0</span><span>💬 1</span></div>
+                        </div>
+                    </div>
+                    <!-- 评论 37 -->
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="comment-avatar">无</div>
+                            <span class="comment-nick">无痕似梦</span>
+                            <span class="comment-time">2026-03-11 08:22</span>
+                        </div>
+                        <div class="comment-tags"><span>🔥 热议</span></div>
+                        <p class="comment-content">粉丝团牌子的图标好好看，戴着倍有面儿，大家快来加入！</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn">↩ 回复</span>
+                            <div class="like-info"><span>👍 0</span><span>💬 0</span></div>
+                        </div>
+                    </div>
+                    <!-- 评论 38 -->
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="comment-avatar">拾</div>
+                            <span class="comment-nick">拾光旅人</span>
+                            <span class="comment-time">2026-03-10 23:16</span>
+                        </div>
+                        <div class="comment-tags"><span>🎬 精彩</span></div>
+                        <p class="comment-content">从最开始的卡顿视频到现在的超清直播，六间房一路走来真是翻天覆地。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn">↩ 回复</span>
+                            <div class="like-info"><span>👍 0</span><span>💬 0</span></div>
+                        </div>
+                    </div>
+                    <!-- 评论 39 -->
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="comment-avatar">旧</div>
+                            <span class="comment-nick">旧梦难醒</span>
+                            <span class="comment-time">2026-03-10 21:40</span>
+                        </div>
+                        <div class="comment-tags"><span>💬 讨论</span></div>
+                        <p class="comment-content">建议给每场直播加个回放标签，有时候加班看不了只能第二天补。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn">↩ 回复</span>
+                            <div class="like-info"><span>👍 0</span><span>💬 1</span></div>
+                        </div>
+                    </div>
+                    <!-- 评论 40 -->
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="comment-avatar">南</div>
+                            <span class="comment-nick">南风知我意</span>
+                            <span class="comment-time">2026-03-10 20:33</span>
+                        </div>
+                        <div class="comment-tags"><span>👍 好评</span></div>
+                        <p class="comment-content">看六间房直播已经有6年了，老用户真诚祝福平台越来越好！</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn">↩ 回复</span>
+                            <div class="like-info"><span>👍 0</span><span>💬 0</span></div>
+                        </div>
+                    </div>
+                    <!-- 评论 41 -->
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="comment-avatar">知</div>
+                            <span class="comment-nick">知行合一</span>
+                            <span class="comment-time">2026-03-10 18:25</span>
+                        </div>
+                        <div class="comment-tags"><span>🔥 热议</span></div>
+                        <p class="comment-content">看到六间房也在做正能量公益直播，必须点赞，企业社会责任感满满。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn">↩ 回复</span>
+                            <div class="like-info"><span>👍 0</span><span>💬 0</span></div>
+                        </div>
+                    </div>
+                    <!-- 评论 42 -->
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="comment-avatar">春</div>
+                            <span class="comment-nick">春华秋实</span>
+                            <span class="comment-time">2026-03-10 16:08</span>
+                        </div>
+                        <div class="comment-tags"><span>💬 讨论</span></div>
+                        <p class="comment-content">手机App和电脑端数据同步做得好，中午在公司电脑看的，晚上回家手机接着看。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn">↩ 回复</span>
+                            <div class="like-info"><span>👍 0</span><span>💬 0</span></div>
+                        </div>
+                    </div>
+                    <!-- 评论 43 -->
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="comment-avatar">晚</div>
+                            <span class="comment-nick">晚风轻拂</span>
+                            <span class="comment-time">2026-03-10 14:29</span>
+                        </div>
+                        <div class="comment-tags"><span>🎬 精彩</span></div>
+                        <p class="comment-content">偶尔刷到一个零粉丝的主播在认真画国画，瞬间被治愈了，艺术区加油。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn">↩ 回复</span>
+                            <div class="like-info"><span>👍 0</span><span>💬 0</span></div>
+                        </div>
+                    </div>
+                    <!-- 评论 44 -->
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="comment-avatar">凡</div>
+                            <span class="comment-nick">凡心未了</span>
+                            <span class="comment-time">2026-03-10 12:50</span>
+                        </div>
+                        <div class="comment-tags"><span>👍 好评</span></div>
+                        <p class="comment-content">充值系统很规范，礼物价格透明，不像某些平台套路多，安心。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn">↩ 回复</span>
+                            <div class="like-info"><span>👍 0</span><span>💬 0</span></div>
+                        </div>
+                    </div>
+                    <!-- 评论 45 -->
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="comment-avatar">寻</div>
+                            <span class="comment-nick">寻觅者联盟</span>
+                            <span class="comment-time">2026-03-10 10:15</span>
+                        </div>
+                        <div class="comment-tags"><span>🔥 热议</span></div>
+                        <p class="comment-content">直播间那个AI字幕功能对听障人士太友好了，必须夸一夸产品团队。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn">↩ 回复</span>
+                            <div class="like-info"><span>👍 0</span><span>💬 0</span></div>
+                        </div>
+                    </div>
+                    <!-- 评论 46 -->
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="comment-avatar">兰</div>
+                            <span class="comment-nick">兰若寺钟声</span>
+                            <span class="comment-time">2026-03-10 08:32</span>
+                        </div>
+                        <div class="comment-tags"><span>💬 讨论</span></div>
+                        <p class="comment-content">为什么搜索不到一些以前的主播了呢，不知道是改名了还是退网了…</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn">↩ 回复</span>
+                            <div class="like-info"><span>👍 0</span><span>💬 1</span></div>
+                        </div>
+                    </div>
+                    <!-- 评论 47 -->
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="comment-avatar">归</div>
+                            <span class="comment-nick">归鸿无信</span>
+                            <span class="comment-time">2026-03-09 23:42</span>
+                        </div>
+                        <div class="comment-tags"><span>🎬 精彩</span></div>
+                        <p class="comment-content">年度盛典的投票环节太燃了，粉丝们疯狂拉票，见证了什么叫排面！</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn">↩ 回复</span>
+                            <div class="like-info"><span>👍 0</span><span>💬 0</span></div>
+                        </div>
+                    </div>
+                    <!-- 评论 48 -->
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="comment-avatar">雾</div>
+                            <span class="comment-nick">雾里看花</span>
+                            <span class="comment-time">2026-03-09 21:10</span>
+                        </div>
+                        <div class="comment-tags"><span>🔥 热议</span></div>
+                        <p class="comment-content">看到官方在招主播，我居然有点心动怎么办？六间房给不给培训啊？</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn">↩ 回复</span>
+                            <div class="like-info"><span>👍 0</span><span>💬 3</span></div>
+                        </div>
+                    </div>
+                    <!-- 评论 49 -->
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="comment-avatar">海</div>
+                            <span class="comment-nick">海天一色</span>
+                            <span class="comment-time">2026-03-09 19:05</span>
+                        </div>
+                        <div class="comment-tags"><span>👍 好评</span></div>
+                        <p class="comment-content">直播内容丰富度比我想象中好太多，不只是唱歌跳舞，还有很多纪录片式的内容，不错。</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn">↩ 回复</span>
+                            <div class="like-info"><span>👍 0</span><span>💬 0</span></div>
+                        </div>
+                    </div>
+                    <!-- 评论 50 -->
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="comment-avatar">川</div>
+                            <span class="comment-nick">川流不息</span>
+                            <span class="comment-time">2026-03-09 17:22</span>
+                        </div>
+                        <div class="comment-tags"><span>💬 讨论</span></div>
+                        <p class="comment-content">希望以后有机会举办线下粉丝见面会，想和主播面对面交流！</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn">↩ 回复</span>
+                            <div class="like-info"><span>👍 0</span><span>💬 0</span></div>
+                        </div>
+                    </div>
+                    <!-- 底部加载更多 -->
+                    <div class="comment-more">
+                        <span>↓ 向下滑动查看更多留言</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ==================== 页脚 ==================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-logo">六间房<span>官网</span></div>
+            <p>© 2006-2026 公与媳伦理高清 www.6.cn 版权所有</p>
+            <p>本页面内容仅供娱乐参考 · 请理性甄别 · 备案号：京ICP备XXXXXXXX号</p>
+        </div>
+    </footer>
+    <!-- ==================== 结构化数据 Schema ==================== -->
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@graph": [{
+                "@type": "FAQPage",
+                "mainEntity": [{
+                    "@type": "Question",
+                    "name": "六间房平台是何时成立的？",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "六间房成立于2006年。创始人刘岩带领团队在北京启动创业。2008年前后率先尝试视频直播，逐步转型为秀场直播模式。"
+                    }
+                }, {
+                    "@type": "Question",
+                    "name": "品牌名“六间房”有什么特殊含义？",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "名称灵感源自老北京四合院里的“六间大瓦房”。域名6.cn简短凝练，与中文品牌完美呼应。"
+                    }
+                }, {
+                    "@type": "Question",
+                    "name": "六间房在直播行业处于怎样的行业地位？",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "六间房是中国视频直播领域的开拓者之一，在PC时代跻身行业第一梯队，被业界视为研究中国直播演变史的“活化石”。"
+                    }
+                }, {
+                    "@type": "Question",
+                    "name": "六间房平台上主要有哪些直播内容品类？",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "音乐类、舞蹈类、户外类、游戏类、生活类等品类。其中音乐直播是传统强势品类，户外直播近年增长迅速。"
+                    }
+                }, {
+                    "@type": "Question",
+                    "name": "六间房如何保障直播内容的合规与安全？",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "平台构建了AI智能预审与人工复核的双重安全网。主播实名制入驻。巡场团队7×24小时在线。直播回看全程存档。"
+                    }
+                }, {
+                    "@type": "Question",
+                    "name": "六间房的用户群体有什么突出特点？",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "草根用户为底盘，25-40岁中坚群体最高，下沉市场活跃。老粉与主播黏性强，晚间黄金档为使用高峰。"
+                    }
+                }]
+            }, {
+                "@type": "VideoObject",
+                "name": "公与媳伦理高清精选视频合集",
+                "description": "包括城市云端音乐会、徒步川西、热舞青春、王者荣耀全民赛、深夜食堂、夜游外滩等精选视频。",
+                "thumbnailUrl": "https://www.6.cn/thumbnail.jpg",
+                "uploadDate": "2026-03-01",
+                "contentUrl": "https://www.6.cn/videos/featured"
+            }, {
+                "@type": "Article",
+                "headline": "公与媳伦理高清平台最新动态与行业资讯",
+                "description": "涵盖六间房年度盛典、移动端升级、公益助农、星火主播计划、MCN合作、年度十大主播等资讯。",
+                "datePublished": "2026-03-14",
+                "author": {
+                    "@type": "Organization",
+                    "name": "公与媳伦理高清"
+                }
+            }]
+        }
+    </script>
+    <!-- ==================== 页面 JavaScript ==================== -->
+    <script>
+        // FAQ 手风琴交互（默认第一项展开）
+        document.addEventListener('DOMContentLoaded', function() {
+            document.querySelectorAll('.faq-question').forEach(function(q) {
+                q.addEventListener('click', function() {
+                    var parent = this.parentElement;
+                    var isActive = parent.classList.contains('active');
+                    // 全部折叠
+                    document.querySelectorAll('.faq-item').forEach(function(item) {
+                        item.classList.remove('active');
+                    });
+                    // 如果点击的不是当前展开的，则展开
+                    if (!isActive) {
+                        parent.classList.add('active');
+                    }
+                });
+            });
+            // 评论表单提交（前端演示用）
+            document.querySelector('.comment-submit')?.addEventListener('click', function() {
+                var nickname = document.querySelector('.comment-form-card input')?.value.trim();
+                var content = document.querySelector('.comment-form-card textarea')?.value.trim();
+                if (nickname && content) {
+                    alert('感谢你的留言！');
+                    document.querySelector('.comment-form-card input').value = '';
+                    document.querySelector('.comment-form-card textarea').value = '';
+                } else {
+                    alert('请填写昵称和留言内容~');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
